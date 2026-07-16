@@ -1,8 +1,9 @@
 # GlobalGameJam
+Sản phẩm trong Global Game Jam 2026
 
 ## Thành viên nhóm
 
-- Trần Hữu Vinh (Leader)
+- Trần Hữu Vinh
 - Lê Hồng Đăng
 - Nguyễn Hà Đức Trung
 - Nguyễn Văn Hiển
